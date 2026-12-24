@@ -18,9 +18,9 @@ A world simulation in which agents learn by trying things and by watching each o
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/yetsax/yetsaduck"><img src="https://raw.githubusercontent.com/yetsax/yetsaduck/main/assets/cover.jpg" alt="YetsaDuck"></a><br>
-<a href="https://github.com/yetsax/yetsaduck"><b>YetsaDuck</b></a><br>
-How far can you trust a learned walking policy? A two-legged robot, tested in simulation.<br>
-<sub>Python · MuJoCo · ONNX</sub>
+<a href="https://github.com/yetsax/yetsaduck"><b>YetsaDuck</b></a> · open source · <a href="https://yetsax.github.io/yetsaduck/">push it in your browser</a><br>
+How far can you trust a robot that learned to walk? Tested in simulation until it falls.<br>
+<sub>Python · MuJoCo · WebAssembly</sub>
 </td>
 </tr>
 <tr>
@@ -55,8 +55,8 @@ Real-time bus departures for Paderborn. A five-digit code opens your stop direct
 
 ## How I work
 
-- **Measure, don't assume.** In [YetsaDuck](https://github.com/yetsax/yetsaduck), the robot reaches only about 60 % of the commanded speed. That is in the results, not hidden.
+- **Measure, don't assume.** In [YetsaDuck](https://github.com/yetsax/yetsaduck), I pushed a walking robot in 600 runs to find the force that makes it fall. The code, the tables and the failures are public.
 - **Show the source.** In [Nabız](https://github.com/yetsax/nabiz), old or missing data is labelled as such and never shown as new.
 - **Protect people by design.** In [Unspoken Kanal](https://github.com/yetsax/UnspokenHere), messages are encrypted in the browser. The server cannot read them.
 
-<sub>These repositories are project pages with results and screenshots. The source code is private.</sub>
+<sub>YetsaDuck is open source. The other repositories are project pages with results and screenshots; their code is private.</sub>
